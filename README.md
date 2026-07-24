@@ -14,7 +14,7 @@ A responsive YouTube homepage clone built using HTML5 and CSS3.
 - CSS3
 
 ## Preview
-(Add a screenshot here)
+![alt text](Screenshot/image.png)
 
 ## Author
-Your Name
+Aditya Sharma
